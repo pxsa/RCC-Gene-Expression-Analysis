@@ -2,6 +2,7 @@
   
 This project investigates whether gene expression patterns from RNA sequencing (RNA-seq) can distinguish clear cell renal cell carcinoma (ccRCC) from non-clear cell renal cell carcinoma (nccRCC).
 
+> I put the code after publishing the corresponding paper
 
 <div align="center">
   <img src="pic/Renal Cell Carcinoma Research Workflow Infographic.png" alt="Blikit" />
